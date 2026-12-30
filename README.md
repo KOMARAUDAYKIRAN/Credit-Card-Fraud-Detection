@@ -1,4 +1,6 @@
-Credit Card Fraud Detection - Classification
+# Credit Card Fraud Detection - Classification
+
+[Compare the six saved model results](https://komaraudaykiran.github.io/Credit-Card-Fraud-Detection/) · [Open the notebook](Classification.ipynb)
 
 Dataset Information
 It is important that credit card companies are able to recognize fraudulent credit card transactions so that customers are not charged for items that they did not purchase.
@@ -19,4 +21,5 @@ Algorithms
 Logistic Regression
 Random Forest
 XGBoost
-Best Model F1 Score: 87.00
+
+Best fraud-class F1 in the saved notebook outputs is **0.8634**.
